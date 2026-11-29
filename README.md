@@ -25,7 +25,7 @@ Mac 2.4.8 incorpora el orden alfabético del alumnado y propone la evaluación d
 - Comprobación de protección del proveedor reutilizada por sesión; cada escritura mantiene su revisión y confirmación.
 - Permisos explícitos de Tauri, actualizaciones de seguridad de SQLite y dependencias y control de coherencia de la clave pública. Sin cambios de esquema ni de formato JSON.
 - 149 pruebas generales, 449 de interfaz y 70 Rust correctas, además de TypeScript, lint, formato y Clippy. Pendiente la prueba visual del espacio vertical por el usuario y la validación nativa en Mac.
-- Instalación manual Windows, sin firma de editor. Pendiente de firma del paquete en el Mac para el canal automático. La descarga y el canal firmado de Mac 2.5.0 se conservan.
+- Instalación manual Windows, sin firma de editor. Firma del actualizador 2.5.1 verificada y publicada; activación automática pendiente de alinear Mac con 2.5.1. La descarga y el canal firmado de Mac 2.5.0 se conservan.
 
 ## Windows 2.5.0
 
