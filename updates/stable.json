@@ -1,11 +1,15 @@
 {
-  "version": "2.5.0",
-  "notes": "Rediseño de Evaluación: contenido a todo el ancho, fecha y edición en los encabezados, borrado con confirmación en el formulario y contador de actividades junto a los pendientes.",
-  "pub_date": "2026-11-25T13:32:45.778550+00:00",
+  "version": "2.5.1",
+  "notes": "Evaluación aprovecha la altura disponible. Sincronización con inspección sin bloquear la edición, cancelación y plazo acotado; permisos explícitos y dependencias actualizadas.",
+  "pub_date": "2026-11-30T01:09:54.401544+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.0/Mi-Cuaderno-2.5.0-Mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY0pXRXk1U05BUEE5SGRQdHIvazc2UEtDVjcvTjFuNzNZY2JRWnZxTzBmNEkrTVlLWHFnN29LcXQ2WG8zVkptWU9zc2dDQTdvNngyalN6dDBEeVl5eWFKSjgrNGZMMkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjEzNTAxCWZpbGU6TWktQ3VhZGVybm8tMi41LjAtTWFjLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjUuMApSanlTSmlyOVZVTmJDRTR6WXQ3S0JnZjNRQlhsMHcvYWEvOVBLYWRYOUxNOTBYenJlWmJtMVNMMDYvdUk4OXBXTG9DV0Z1bTh3cHBPQjV4STU3R1BDdz09Cg=="
+      "url": "https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.1/Mi-Cuaderno-2.5.1-Mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY0pXRXk1U05BUEZIR3lvV1Vod0c3SThSSFpwWUFCelR3TkNZOEJNaVhFazRLQUJJbXpwWlFnMmhxOS9mS3FtMmszWTYvV0pVR0lvK3pMZTgxNkxyV3hRY3VBWmVXS2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwOTIyCWZpbGU6TWktQ3VhZGVybm8tMi41LjEtTWFjLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjUuMQp4ZXRiU3M0WU1aNEVvUU5hTEZYOTNHdHBGaHhIdXljZWFCZVpIMGxrbG5tWkdQdElSZ2k5YVpDRVlBNEVwOU9Nb1FVNkZ1NUNLQS9vQi9QSVRhdEdDZz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.1/Mi-Cuaderno-2.5.1-Windows-x64-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY0pXRXk1U05BUEtBaEdCMGZYd2p4L1V4eExoeFFoeUdIL0JPVlBnbyt6ZnNCbUtuQzJhamY0bUtXWFdTbjRoa0c5Mi9CWnVCZUFjcXhsM0JBcjZxdVUvc3F2bEU4MkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg3OTYyCWZpbGU6TWktQ3VhZGVybm8tMi41LjEtV2luZG93cy14NjQtU2V0dXAuZXhlCXZlcnNpb246Mi41LjEKYWhUQlJtMWJQcHpHaytBNGRIR05vMGhYZ0ZqQVcwdHZZTzltNlVObHFkYnRkSGpVRDd2Y3Bzdjd1SFdYcE9TK2RCV3NRaWYvL0k0ajN0UHR4eE1iQmc9PQo="
     }
   }
 }

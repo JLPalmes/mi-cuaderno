@@ -22,7 +22,7 @@ Mac 2.4.8 incorpora el orden alfabético del alumnado y propone la evaluación d
 
 - Incorpora los cambios de Roquetes: altura útil en Evaluación, sincronización con cancelación y plazos y permisos explícitos.
 - En Mac pasan 149 pruebas generales, 449 de interfaz y 70 Rust; cinco pruebas opcionales omitidas. Pendiente la comprobación visual en uso cotidiano.
-- Instalador manual y fuentes publicados. La actualización automática Mac espera la firma; el canal estable sigue en Mac 2.5.0 hasta completarla junto con Windows 2.5.1.
+- Instalador manual y fuentes publicados. Firmas de Mac y Windows verificadas; actualización automática 2.5.1 disponible para ambas plataformas.
 
 ## Windows 2.5.1
 
@@ -31,7 +31,7 @@ Mac 2.4.8 incorpora el orden alfabético del alumnado y propone la evaluación d
 - Comprobación de protección del proveedor reutilizada por sesión; cada escritura mantiene su revisión y confirmación.
 - Permisos explícitos de Tauri, actualizaciones de seguridad de SQLite y dependencias y control de coherencia de la clave pública. Sin cambios de esquema ni de formato JSON.
 - 149 pruebas generales, 449 de interfaz y 70 Rust correctas, además de TypeScript, lint, formato y Clippy. Pendiente la prueba visual del espacio vertical por el usuario. La validación nativa Mac está descrita arriba.
-- Instalación manual Windows, sin firma de editor. Firma del actualizador 2.5.1 verificada y publicada; activación automática pendiente de la firma de Mac 2.5.1 para el canal común. Se conserva el canal firmado de Mac 2.5.0.
+- Instalador Windows sin firma de editor. Firma del actualizador 2.5.1 verificada y publicada; canal automático 2.5.1 activo para Windows y Mac.
 
 ## Windows 2.5.0
 
