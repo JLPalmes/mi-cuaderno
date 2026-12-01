@@ -22,7 +22,7 @@ Mac 2.4.8 incorpora el orden alfabético del alumnado y propone la evaluación d
 
 - Columnas de actividades ordenadas por fecha programada, de más antigua a más reciente.
 - Modificar la fecha recoloca la columna; fechas iguales conservan su orden de creación.
-- Instalador manual publicado; firma de Mac pendiente. El canal automático común sigue en 2.5.1 hasta preparar ambas plataformas firmadas.
+- Instalador manual y firma del actualizador Mac publicados y verificados. El canal automático común sigue en 2.5.1 hasta disponer de Windows 2.5.2 firmado.
 
 ## Mac 2.5.1
 
