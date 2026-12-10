@@ -9,8 +9,8 @@ Cuaderno del profesor para organizar grupos y alumnado, actividades, calificacio
 ## Descargar
 
 - **[Windows x64 — descargar Mi Cuaderno 2.5.3 (.exe)](https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.3/Mi-Cuaderno-2.5.3-Windows-x64-Setup.exe)**.
-- **[Mac Apple Silicon — descargar Mi Cuaderno 2.5.4 (.dmg)](https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.4/Mi-Cuaderno-2.5.4-Mac-arm64.dmg)**. Requiere M1 o posterior y macOS 11 o posterior; no es compatible con Mac Intel.
-- Publicaciones con fuentes y licencias: [Windows 2.5.3](https://github.com/JLPalmes/mi-cuaderno/releases/tag/v2.5.3) y [Mac 2.5.4](https://github.com/JLPalmes/mi-cuaderno/releases/tag/v2.5.4).
+- **[Mac Apple Silicon — descargar Mi Cuaderno 2.5.5 (.dmg)](https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.5/Mi-Cuaderno-2.5.5-Mac-arm64.dmg)**. Requiere M1 o posterior y macOS 11 o posterior; no es compatible con Mac Intel.
+- Publicaciones con fuentes y licencias: [Windows 2.5.3](https://github.com/JLPalmes/mi-cuaderno/releases/tag/v2.5.3) y [Mac 2.5.5](https://github.com/JLPalmes/mi-cuaderno/releases/tag/v2.5.5).
 
 El usuario confirmó que el salto al editar notas quedó resuelto en **Windows 2.4.5** y **Mac 2.4.7**. El instalador de Windows 2.4.5 se compiló desde `e7120ce` y el de Mac desde `d614ff7`, que incluye los ajustes posteriores de interfaz. Ambas versiones incluyen Pincel por evaluación, observaciones, recuperaciones, registros sin ponderación y asistencia por sesiones, y admiten copias JSON de formato 3. **Las nuevas copias JSON de formato 3 no pueden importarse en Mac 2.0.2 ni en Windows hasta 2.2.1.** Se aceptan las copias antiguas y se conserva un respaldo SQLite antes de actualizar.
 
@@ -18,13 +18,21 @@ El instalador de Windows no tiene firma de editor. **Antes de actualizar, export
 
 Mac 2.4.8 incorpora el orden alfabético del alumnado y propone la evaluación de la última sesión del grupo. [Instalador, fuentes, licencias y huellas](https://github.com/JLPalmes/mi-cuaderno/releases/tag/v2.4.8).
 
+## Mac 2.5.5
+
+- Incluye la recuperación del actualizador de 2.5.4: consultas con plazo, descarga cancelable y protección de la instalación.
+- Fechas de sesiones en formato español al registrar faltas, tanto en el selector como en el campo de fecha, sin cambiar los datos guardados.
+- Casillas de sincronización alineadas con la primera línea de su texto.
+- 459 pruebas de interfaz y 74 nativas correctas en Mac; pendiente el uso cotidiano con el canal real.
+- Instalador manual Mac publicado; Windows 2.5.5 en preparación. Firmas pendientes; el canal automático común sigue en 2.5.3.
+
 ## Mac 2.5.4
 
 - Plazos de consulta y descarga para recuperar el control cuando el canal no responde.
 - Descarga cancelable; cerrar Ayuda espera la confirmación nativa de cancelación para impedir una instalación tardía.
 - Protege la fase de respaldo e instalación una vez iniciada y mantiene la firma y los controles de conservación de datos.
 - 459 pruebas de interfaz y 74 nativas correctas en Mac; pendiente el uso cotidiano con el canal real.
-- Instalador manual Mac publicado; Windows 2.5.4 en preparación. Firmas pendientes; el canal automático común sigue en 2.5.3.
+- Entrega intermedia sustituida por 2.5.5. No se publicó un instalador Windows 2.5.4 ni se activó esta versión en el canal automático.
 
 ## Windows y Mac 2.5.3
 
