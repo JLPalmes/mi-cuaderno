@@ -24,7 +24,7 @@ Mac 2.4.8 incorpora el orden alfabético del alumnado y propone la evaluación d
 - Controles disponibles tras cancelar o fallar la autorización; comprobado también el error de contraseña de cifrado sin incorporar datos.
 - Corregidos los avisos de seguridad de DOMPurify y Terser. Auditoría pnpm limpia.
 - 454 pruebas de interfaz y 72 nativas correctas en Mac; pendiente el uso cotidiano con Google.
-- Instaladores manuales Mac y Windows publicados y verificados. Windows generado en Actions con 454 pruebas de interfaz correctas. Firmas pendientes; el canal automático común sigue en 2.5.2.
+- Instaladores y firmas de Mac y Windows publicados y verificados. Windows generado en Actions con 454 pruebas de interfaz correctas. Canal automático común 2.5.3 activo para ambas plataformas.
 
 ## Windows y Mac 2.5.2
 

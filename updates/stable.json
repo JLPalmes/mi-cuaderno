@@ -1,15 +1,15 @@
 {
-  "version": "2.5.2",
-  "notes": "Las columnas de actividades se ordenan por fecha programada, de más antigua a más reciente. Al modificar una fecha la columna se recoloca; fechas iguales conservan su orden de creación.",
-  "pub_date": "2026-12-01T21:55:53.202690+00:00",
+  "version": "2.5.3",
+  "notes": "Corrige el bloqueo al abandonar la autorización de Google: permite cancelar desde el botón, la X o Escape y volver a conectar. Incluye correcciones de dependencias de seguridad.",
+  "pub_date": "2026-12-10T02:24:01.150990+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.2/Mi-Cuaderno-2.5.2-Mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY0pXRXk1U05BUFBIaUhvWWRTSEZLQkkxSnlrdzM0bGY4VU1mOTZtSHNhcFJvaGpONjdQOFdHWERjR0lHSmlORnZ3Tis0ZHdLWG11N1pkYUdZMzJpRUdUL2ozRUlVdEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1ODM2CWZpbGU6TWktQ3VhZGVybm8tMi41LjItTWFjLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjUuMgpMTC9VWXFBNERtMHprZGdZTGppakxWY1d5ZG5HYXN3eWhNTWtNSEE5eGhmVHd1TWJSRTEvYWJlREt2R3ZndCt3NUw1QXNHWGhRaU4xMGVUVjZhVEJDZz09Cg=="
+      "url": "https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.3/Mi-Cuaderno-2.5.3-Mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY0pXRXk1U05BUE4wWXJOeWdjVUduZXh0dGEvcmtwRGQzL3ArUmpxdFFOb3pGampZQzd1RjlQSndNZHdsRW45TzcxZ3RqNjVIcG1CbWFUOVNVTW52NEUzMkJJV3krU0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5MzQ2CWZpbGU6TWktQ3VhZGVybm8tMi41LjMtTWFjLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjUuMwp0N05IMFJqRDlrL0pONFRaQ1ErMFlMbml2UUMyaldZMUMreVJoYURhWkVCenROajFqS0N0SWVYMzRMN0pHRHpHMHlZQlJQR0dsMHBYMGpqYm92MWNBZz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.2/Mi-Cuaderno-2.5.2-Windows-x64-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY0pXRXk1U05BUEVlK0U5Mm45Q25MWmFpUkF6VUxDczJ0eEp6T0lPdTNrbVZUY05yeFpnRUdySktHSmI4OGIwcFYzdm8xemFDNm0vcTVwU0JrMEwxRks5eTFwQmptcFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYyMDg4CWZpbGU6TWktQ3VhZGVybm8tMi41LjItV2luZG93cy14NjQtU2V0dXAuZXhlCXZlcnNpb246Mi41LjIKTkRDY1ZjKzdyYW9YYlNNazVPS1ZheU83WC9DWnVjZWZmbktKeDd1RWltWFk1YlRtRzRjSTMrTy9JT2swU1Vxa0EyTkdCYURIR1paMDd4cTBZaWFBQ2c9PQo="
+      "url": "https://github.com/JLPalmes/mi-cuaderno/releases/download/v2.5.3/Mi-Cuaderno-2.5.3-Windows-x64-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY0pXRXk1U05BUER5M0RjdmdRUENOMXlOaDVzbURxWDZucVBGUnZvZHRyb2ZqUUtSb0loaXlyVHdsNHRFdW1BeFZyR1pRV2pPU1RwMW5ZbTNEamdCYWhkYnNrUkNDMkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5MzU2CWZpbGU6TWktQ3VhZGVybm8tMi41LjMtV2luZG93cy14NjQtU2V0dXAuZXhlCXZlcnNpb246Mi41LjMKT3prUHR2VEtXTmp4M0t6UmdjSzVtUEFrSDRIdnZTaDNSY1cwQjVDampzd0QwcllDcVoxTEM2TWpKT2xGYzlFMDQvWG5zTzk4WGNJSWFXS0hKU1c4QXc9PQo="
     }
   }
 }
