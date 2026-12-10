@@ -24,7 +24,7 @@ Mac 2.4.8 incorpora el orden alfabético del alumnado y propone la evaluación d
 - Fechas de sesiones en formato español al registrar faltas, tanto en el selector como en el campo de fecha, sin cambiar los datos guardados.
 - Casillas de sincronización alineadas con la primera línea de su texto.
 - 459 pruebas de interfaz y 74 nativas correctas en Mac; pendiente el uso cotidiano con el canal real.
-- Instaladores manuales Mac y Windows publicados y verificados. Windows generado en Actions con 459 pruebas de interfaz correctas. Firma Windows verificada y publicada; firma Mac pendiente. El canal automático común sigue en 2.5.3.
+- Instaladores y firmas de Mac y Windows publicados y verificados. Windows generado en Actions con 459 pruebas de interfaz correctas. Canal automático común 2.5.5 activo para ambas plataformas.
 
 ## Mac 2.5.4
 
