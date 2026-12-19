@@ -2287,7 +2287,7 @@ Origen: https://github.com/MikeMcl/decimal.js-light.git
 Autores declarados: {"name":"Michael Mclaughlin","email":"M8ch88l@gmail.com"}
 Aviso 248: LICENCE.md
 ========================================================================
-npm: dompurify 3.4.17
+npm: dompurify 3.5.0
 Licencia: (MPL-2.0 OR Apache-2.0)
 Origen: git://github.com/cure53/DOMPurify.git
 Autores declarados: "Dr.-Ing. Mario Heiderich, Cure53 <mario@cure53.de> (https://cure53.de/)"
